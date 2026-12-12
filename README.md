@@ -5,7 +5,6 @@ A budget allocation planner built for the **HackerRank Orchestrate Challenge –
 ## Overview
 The system analyzes campaign performance data and recommends optimal budget allocations across 30 campaigns while respecting eligibility, spending limits, and primary and secondary metric constraints.
 
-## Assets
 
 ![Project Image 1](assets/img.png)
 
